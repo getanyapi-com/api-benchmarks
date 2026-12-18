@@ -3,12 +3,14 @@
 
 Usage: python3 score.py [data folder]   (default: the 2026-12-18 folder next to this file)
 
-For each benchmark it checks that every service called every input once, that outputs.json
+For each benchmark it checks that every service called each of its inputs once, that outputs.json
 holds exactly one entry for each (service, input_id) in observations.csv, and that the hits
 and total recorded in each observation follow from the values in its output entry. It also
-checks that run-costs.csv lists each service with its call count. It prints each service's
-calls, failed calls, hits over total, measured fraction, run cost and cost basis, the estimated
-cost of each study and of the whole run, then exits 1 if any check failed. Python 3.8 or later, standard library only, no network.
+checks that run-costs.csv lists each service with its call count. The YouTube study must hold
+exactly the 20 videos listed below. API Tool Calls must have exactly the original 11 and every
+other service all 20. It prints each service's calls, failed calls, hits over total, measured
+fraction, run cost and cost basis, the estimated cost of each study and of the whole run, then
+exits 1 if any check failed. Python 3.8 or later, standard library only, no network.
 """
 import csv
 import json
@@ -36,6 +38,18 @@ METRIC = {
 COST_FIELDS = ["service", "calls", "cost_usd", "basis", "uncharged_calls"]
 COST_BASES = {"receipt", "usage", "estimate", "free"}
 SPOKEN_PHRASES = 2  # two known phrases per video, both must appear
+# The 11 videos of the first YouTube run (commit f7f2c57e3f6961e1cbb41c0d1093f2c65f8b960d).
+YOUTUBE_ORIGINAL = frozenset({
+    "UF8uR6Z6KLc", "J7DzL2_Na80", "Ks-_Mh1QhMc", "aircAruvnKk", "kCc8FmEb1nY", "8S0FDjFBj8o",
+    "A1Zb3xFP2ms", "CFcmJu1puLs", "6DXmjKlL0Os", "NPE7i8wuupk", "ldybnuFxdiQ",
+})
+YOUTUBE_ADDED = frozenset({
+    "Yocja_N5s1I", "yv64abAJvEA", "h6fcK_fRYaI", "IDDmrzzB14M", "2igfLjjBuZw", "Wr2YJoQeYsE",
+    "t9fP_b8Ebow", "dP_Rl5E9Yg0", "eVGTQerRYbI",
+})
+# A study's full input set, where the scorer pins it, and services that ran only part of it.
+STUDY_INPUTS = {"youtube-transcript-api": YOUTUBE_ORIGINAL | YOUTUBE_ADDED}
+PARTIAL = {"youtube-transcript-api": {"API Tool Calls": YOUTUBE_ORIGINAL}}
 
 
 def count(cell):
@@ -114,17 +128,25 @@ def read_outputs(folder):
     return outputs, problems
 
 
-def check_coverage(rows, outputs):
-    """Every service called every input once, and outputs.json pairs with observations.csv."""
+def check_coverage(slug, rows, outputs):
+    """Every service called each of its inputs once, and outputs.json pairs with observations.csv."""
     problems, seen = [], {}
     for r in rows:
         key = (r["service"], r["input_id"])
         seen[key] = seen.get(key, 0) + 1
     problems += [f"{s} called {i!r} {n} times" for (s, i), n in seen.items() if n > 1]
     inputs = {r["input_id"] for r in rows}
+    if slug in STUDY_INPUTS:
+        problems += [f"no service called {i!r}" for i in sorted(STUDY_INPUTS[slug] - inputs)]
+        problems += [f"{i!r} is not one of the study's inputs" for i in sorted(inputs - STUDY_INPUTS[slug])]
+        inputs = STUDY_INPUTS[slug]
+    partial = PARTIAL.get(slug, {})
+    problems += [f"{s} has no calls" for s in sorted(set(partial) - {r["service"] for r in rows})]
     for service in sorted({r["service"] for r in rows}):
-        for input_id in sorted(inputs - {i for s, i in seen if s == service}):
-            problems.append(f"{service} has no call for {input_id!r}")
+        called = {i for s, i in seen if s == service}
+        expected = partial.get(service, inputs)
+        problems += [f"{service} has no call for {i!r}" for i in sorted(expected - called)]
+        problems += [f"{service} called {i!r}, outside its stated inputs" for i in sorted(called - expected)]
     problems += [f"no output for {k}" for k in sorted(set(seen) - set(outputs))]
     problems += [f"output {k} has no observation" for k in sorted(set(outputs) - set(seen))]
     return problems
@@ -300,7 +322,7 @@ def main():
         costs, cost_problems = read_costs(folder, rows)
         problems += cost_problems
         if outputs is not None:
-            problems += check_coverage(rows, outputs) + verify(slug, rows, outputs)
+            problems += check_coverage(slug, rows, outputs) + verify(slug, rows, outputs)
         failed += [f"{slug}: {p}" for p in problems]
         run_cost += report(slug, score(slug, rows), costs)
     print(f"\nEstimated cost of the whole run, all bases and the reference included: ${run_cost}")
@@ -308,7 +330,7 @@ def main():
         print(f"CHECK FAILED {problem}")
     if failed:
         return 1
-    print("All checks passed. Every service called every input once, and every recorded hits and total matches outputs.json, and run-costs.csv matches each service's calls.")
+    print("All checks passed. Every service called each of its inputs once, every recorded hits and total matches outputs.json, and run-costs.csv matches each service's calls.")
     return 0
 
 

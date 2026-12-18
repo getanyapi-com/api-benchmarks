@@ -1,6 +1,6 @@
 # API benchmarks
 
-On December 18, 2026 (UTC), AnyAPI tested 34 competing products and its own API on 66 inputs. The 883 records include five calls to CompsAPI for the eBay reference prices. Each service received each input in its study once. AnyAPI sells access to the kinds of data compared here.
+On December 18, 2026 (UTC), AnyAPI tested 34 competing products and its own API on 75 inputs. The 1,000 records include five calls to CompsAPI for the eBay reference prices. Each service received each input in its study once, with one exception. API Tool Calls received only the first 11 of the 20 YouTube videos. AnyAPI sells access to the kinds of data compared here.
 
 | Benchmark | What we checked | Inputs | Services | Data |
 | --- | --- | --- | --- | --- |
@@ -8,7 +8,9 @@ On December 18, 2026 (UTC), AnyAPI tested 34 competing products and its own API 
 | Google Maps places | Whether a search by place name puts that place first | 14 places | 13 | [providers](2026-12-18/google-maps-api-pricing/providers.csv), [observations](2026-12-18/google-maps-api-pricing/observations.csv), [outputs](2026-12-18/google-maps-api-pricing/outputs.json), [run costs](2026-12-18/google-maps-api-pricing/run-costs.csv) |
 | Google Maps reviews | Whether reviews for a place come back with review IDs | 7 places | 13 | [providers](2026-12-18/google-reviews-api/providers.csv), [observations](2026-12-18/google-reviews-api/observations.csv), [outputs](2026-12-18/google-reviews-api/outputs.json), [run costs](2026-12-18/google-reviews-api/run-costs.csv) |
 | Instagram profiles | Whether a handle returns that account, using handles the organization links from its own website | 29 handles | 14 | [providers](2026-12-18/instagram-api/providers.csv), [observations](2026-12-18/instagram-api/observations.csv), [outputs](2026-12-18/instagram-api/outputs.json), [run costs](2026-12-18/instagram-api/run-costs.csv) |
-| YouTube transcripts | Whether the transcript is in the language spoken, checked by two known phrases per video | 11 videos | 14 | [providers](2026-12-18/youtube-transcript-api/providers.csv), [observations](2026-12-18/youtube-transcript-api/observations.csv), [outputs](2026-12-18/youtube-transcript-api/outputs.json), [run costs](2026-12-18/youtube-transcript-api/run-costs.csv) |
+| YouTube transcripts | Whether the transcript is in the language spoken, checked by two known phrases per video | 20 videos (11 for API Tool Calls) | 14 | [providers](2026-12-18/youtube-transcript-api/providers.csv), [observations](2026-12-18/youtube-transcript-api/observations.csv), [outputs](2026-12-18/youtube-transcript-api/outputs.json), [run costs](2026-12-18/youtube-transcript-api/run-costs.csv) |
+
+The YouTube study first ran on 11 videos and was then extended with 9 more verified videos. The data from the first run is at commit [f7f2c57e3f6961e1cbb41c0d1093f2c65f8b960d](https://github.com/getanyapi-com/api-benchmarks/tree/f7f2c57e3f6961e1cbb41c0d1093f2c65f8b960d).
 
 ## Read the data
 
@@ -27,45 +29,47 @@ Run the following command with Python 3.8 or later. It uses only the standard li
 python3 score.py
 ```
 
-The script checks for missing or duplicate calls and matches each observation to exactly one output. It checks the recorded counts against the fields in those outputs and prints each service's results and failed calls. It also checks that `run-costs.csv` lists every service once with its number of calls, and prints each service's cost and basis with the total for each study and the whole run. A failed check returns exit status 1.
+The script checks for missing or duplicate calls and matches each observation to exactly one output. It checks the recorded counts against the fields in those outputs and prints each service's results and failed calls. For YouTube it checks that the study holds exactly the 20 listed videos, that API Tool Calls has exactly the original 11 and that every other service has all 20. It also checks that `run-costs.csv` lists every service once with its number of calls, and prints each service's cost and basis with the total for each study and the whole run. A failed check returns exit status 1.
 
 | Study | How the score is calculated |
 | --- | --- |
 | Maps places | Count inputs where the first returned place ID equals the expected ID. |
 | Maps reviews | Count places that returned at least one review ID on the first page. Each observation shows the number of distinct IDs. A blank count means the call failed or the service supplied reviews without IDs. Zero means the page was empty. Page sizes vary. |
 | Instagram | Count handles that match the returned username, ignoring case. |
-| YouTube | Count videos matching both test phrases in the spoken language. A translation can miss both phrases. This check uses the recorded phrase counts and does not measure the accuracy of the entire transcript. |
+| YouTube | Count videos matching both test phrases in the spoken language. A translation can miss both phrases. API Tool Calls is scored out of 11 videos and every other service out of 20. This check uses the recorded phrase counts and does not measure the accuracy of the entire transcript. |
 | eBay | Count listings with a displayed or explicit accepted price equal to the reference accepted price, divided by all matched test listings. Searches with no overlap add nothing to either count. |
 
-The first four studies include every input in the denominator. HTTP errors and reported failures with HTTP 200 count as misses. An empty answer or a missing target can also be a miss even if the request succeeded. The script can check the published measurements, but it cannot reconstruct omitted material such as transcript text or individual review IDs.
+The first four studies include every input a service received in its denominator. HTTP errors and reported failures with HTTP 200 count as misses. An empty answer or a missing target can also be a miss even if the request succeeded. The script can check the published measurements, but it cannot reconstruct omitted material such as transcript text or individual review IDs.
 
 ## Prices
 
-The price directories reflect public pricing and documentation on December 16, 2026. When a rate per 1,000 is available, check the assumptions in that row. Some rates require a larger purchase or full use of a plan. The units are transcripts for YouTube, profiles for Instagram, places or reviews for Maps and calls for eBay. Currencies are shown as published.
+The comparison pages on getanyapi.com show these published prices per 1,000 units. The run costs below are published only in this dataset.
+
+The price directories reflect public pricing and documentation checked on December 16 and 18, 2026. See each row for the check date. When a rate per 1,000 is available, check the assumptions in that row. Some rates require a larger purchase or full use of a plan. The units are transcripts for YouTube, profiles for Instagram, places or reviews for Maps and calls for eBay. Currencies are shown as published.
 
 AnyAPI's rows link to its catalog. The site reads the price from the catalog when loading the comparison. The Maps price calculations assume 20 places per search or 100 reviews per call. Actual results per request varied in the study.
 
 ## Run costs
 
-The 883 calls cost an estimated **$0.49** in total. We used existing plans, prepaid balances and free allowances. No new purchases were needed. AnyAPI's 66 calls account for $0.04137 at the customer price recorded in the responses.
+The 1,000 calls cost an estimated **$0.59** in total. We used existing plans, prepaid balances and free allowances. No new purchases were needed. AnyAPI's 75 calls account for $0.04497 at the customer price recorded in the responses.
 
 | Study | Calls | Estimated cost in USD |
 | --- | ---: | ---: |
-| [YouTube transcripts](2026-12-18/youtube-transcript-api/run-costs.csv) | 154 | $0.102402 |
+| [YouTube transcripts](2026-12-18/youtube-transcript-api/run-costs.csv) | 271 | $0.199839 |
 | [Instagram profiles](2026-12-18/instagram-api/run-costs.csv) | 406 | $0.187058 |
 | [Google Maps places](2026-12-18/google-maps-api-pricing/run-costs.csv) | 182 | $0.109555 |
 | [Google Maps reviews](2026-12-18/google-reviews-api/run-costs.csv) | 91 | $0.046258 |
 | [eBay sold listings, including CompsAPI](2026-12-18/ebay-api/run-costs.csv) | 50 | $0.045451 |
-| **Total** | **883** | **$0.490724** |
+| **Total** | **1,000** | **$0.588161** |
 
 Each row in `run-costs.csv` names a `service`, its number of `calls` and the combined `cost_usd` for those calls. We rounded each service's subtotal to the nearest millionth of a dollar before adding it to the study total.
 
 | Cost basis (`basis`) | Calls | How we calculated it |
 | --- | ---: | --- |
-| `receipt` | 124 | We summed the dollar charges the service returned. |
-| `usage` | 290 | We multiplied metered usage by our account's unit rate. |
-| `estimate` | 223 | We applied the recorded rates to requests, pages or returned items. We assumed each call was billable unless the response or billing terms indicated otherwise. |
-| `free` | 246 | The calls used a free allowance and cost $0. |
+| `receipt` | 133 | We summed the dollar charges the service returned. |
+| `usage` | 335 | We multiplied metered usage by our account's unit rate. |
+| `estimate` | 241 | We applied the recorded rates to requests, pages or returned items. We assumed each call was billable unless the response or billing terms indicated otherwise. |
+| `free` | 291 | The calls used a free allowance and cost $0. |
 
 The `uncharged_calls` column counts waived requests and zero-cost cache hits on paid accounts. It includes two failed Crawl4AI review requests under its billing policy. Free allowances appear separately under `free`.
 
@@ -73,7 +77,7 @@ Estimates assume full use of included plan units. Serper reported 42 units acros
 
 ## Accounts and settings
 
-The `access` column records how each service was tested. Free plans may behave differently from paid plans. On Instagram, SocialTap's first five calls used a keyless trial and the other 24 used free signup credits.
+The `access` column records how each service was tested. Free plans may behave differently from paid plans. On Instagram, SocialTap's first five calls used a keyless trial and the other 24 used free signup credits. On YouTube, FreeTranscriptAPI ran the first 11 videos anonymously and the 9 added videos on a free account. API Tool Calls ran the first 11 videos anonymously. Its daily limit per IP address stopped further calls, and it offers no free account, so it has no results for the 9 added videos.
 
 ## eBay notes
 
@@ -86,4 +90,4 @@ The `access` column records how each service was tested. Free plans may behave d
 
 ## Limits
 
-The calls ran from 00:43 to 01:19 UTC. A single attempt per input gives a snapshot. For example, upAPI returned HTTP 503 on every Maps call during the run. Results may differ on another day, on another plan or for other inputs. The price directories cover a broader selection than the test panel and may omit products.
+The original calls ran from 00:43 to 01:19 UTC. The additional YouTube calls ran from 03:43 to 03:48 UTC. A single attempt per input gives a snapshot. For example, upAPI returned HTTP 503 on every Maps call during the run. Results may differ on another day, on another plan or for other inputs. API Tool Calls covers 11 of the 20 YouTube videos, so its fraction is not directly comparable with the other services. We used YouTube captions as the sole reference for the 9 added videos. For Hindi, Korean and Russian, only automatic captions were available. Some test phrases are single words. The price directories cover a broader selection than the test panel and may omit products.
