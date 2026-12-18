@@ -1,0 +1,407 @@
+service,role,access,input_id,input_label,reference_url,utc,http,outcome,hits,total,detail
+SocialTap,competitor,anonymous (keyless free trial),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:43:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,anonymous (keyless free trial),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:43:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,anonymous (keyless free trial),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:43:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,anonymous (keyless free trial),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:43:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,anonymous (keyless free trial),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:43:14Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:44Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:57:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:58:01Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:58:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:58:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:58:16Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:30Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:44Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:58:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:58:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:58:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:14Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:17Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:59:21Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:25Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:27Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:30Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:31Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:36Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:40Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:43Z,200,error,0,1,failure run_failed_auth_wall
+AnyAPI,anyapi,authenticated (AnyAPI key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:59:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:59:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:59:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:59:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:59:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:01Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:04Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:07Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:14Z,200,error,0,1,failure run_failed_auth_wall
+AnyAPI,anyapi,authenticated (AnyAPI key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T01:00:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:22Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:23Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:27Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:30Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T01:00:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:00:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:00:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:00Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:03Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:10Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:16Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),amul_india,amul_india,https://amul.com/,2026-12-18T01:01:29Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:34Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:38Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:42Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:01:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T01:02:03Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:07Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:21Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:22Z,400,error,0,1,failure http_400
+EnrichedNow,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:25Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T01:02:30Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:31Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:35Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:38Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:45Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:02:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T01:03:00Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:01Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:03Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T01:03:29Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:30Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:34Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:03:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T01:04:04Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:17Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:22Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:23Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:28Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T01:04:34Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:35Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:42Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:04:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T01:05:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:04Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:16Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:22Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:28Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:33Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T01:05:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:42Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:44Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:05:58Z,400,error,0,1,failure http_400
+EnrichedNow,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:06:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T01:06:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:16Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:20Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:23Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:25Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:28Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:28Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T01:06:34Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),who,who,https://www.who.int/,2026-12-18T01:06:40Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:42Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:06:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:07:00Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:07:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T01:07:10Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:14Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:17Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:20Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:25Z,200,not_found,0,1,no profile returned
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:27Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:29Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:32Z,200,error,0,1,failure run_failed_auth_wall
+AnyAPI,anyapi,authenticated (AnyAPI key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T01:07:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:38Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:40Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:42Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:45Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:07:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:08:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T01:08:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:15Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:17Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:20Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:21Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:25Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:29Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T01:08:34Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:36Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:37Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:40Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:44Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:08:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T01:09:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:10Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:15Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:21Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:23Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:27Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:29Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:34Z,200,error,0,1,failure run_failed_auth_wall
+AnyAPI,anyapi,authenticated (AnyAPI key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T01:09:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:45Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:09:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T01:10:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),cern,cern,https://home.cern/,2026-12-18T01:10:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:14Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:17Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:22Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:24Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:28Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:29Z,400,error,0,1,failure http_400
+EnrichedNow,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),tate,tate,https://www.tate.org.uk/,2026-12-18T01:10:36Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:39Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:40Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:45Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T01:10:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),mit,mit,https://www.mit.edu/,2026-12-18T01:11:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:04Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:10Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:14Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:15Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:19Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:21Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T01:11:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:11:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:11:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:11:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:03Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:10Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:16Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:22Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T01:12:26Z,200,ok,1,1,returned username matches the handle on the org's own site
+HikerAPI,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:28Z,200,ok,1,1,returned username matches the handle on the org's own site
+ScrapeCreators,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:29Z,200,ok,1,1,returned username matches the handle on the org's own site
+context.dev,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:32Z,200,ok,1,1,returned username matches the handle on the org's own site
+Scrappa,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:35Z,200,ok,1,1,returned username matches the handle on the org's own site
+Virev,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:36Z,200,ok,1,1,returned username matches the handle on the org's own site
+HeraScrape,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:41Z,200,ok,1,1,returned username matches the handle on the org's own site
+APIAll (RapidAPI),competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:42Z,200,ok,1,1,returned username matches the handle on the org's own site
+Instagram Public Data (RapidAPI),competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+TikHub,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+EnrichedNow,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+AnyAPI,anyapi,authenticated (AnyAPI key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T01:12:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:54:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:54:43Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:54:44Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:54:45Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:54:45Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T00:54:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),amul_india,amul_india,https://amul.com/,2026-12-18T00:54:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T00:54:47Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T00:54:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T00:54:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T00:54:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T00:54:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T00:54:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T00:54:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T00:54:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T00:54:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),who,who,https://www.who.int/,2026-12-18T00:54:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T00:54:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T00:54:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T00:54:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T00:54:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T00:54:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T00:54:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),cern,cern,https://home.cern/,2026-12-18T00:54:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),tate,tate,https://www.tate.org.uk/,2026-12-18T00:54:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),mit,mit,https://www.mit.edu/,2026-12-18T00:54:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T00:54:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T00:54:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+LurkAPI,competitor,authenticated (API key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T00:54:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),isro.dos,isro.dos,https://www.isro.gov.in/,2026-12-18T00:54:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),safaricomplc_,safaricomplc_,https://www.safaricom.co.ke/,2026-12-18T00:54:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),te_papa,te_papa,https://www.tepapa.govt.nz/,2026-12-18T00:54:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),usp.oficial,usp.oficial,https://www.usp.br/,2026-12-18T00:54:53Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),uzh.ch,uzh.ch,https://www.uzh.ch/en.html,2026-12-18T00:54:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T00:54:55Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),amul_india,amul_india,https://amul.com/,2026-12-18T00:54:56Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T00:54:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T00:54:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T00:54:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T00:54:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T00:55:00Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T00:55:01Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T00:55:01Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T00:55:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T00:55:03Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),who,who,https://www.who.int/,2026-12-18T00:55:04Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T00:55:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T00:55:06Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T00:55:07Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T00:55:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T00:55:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T00:55:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),cern,cern,https://home.cern/,2026-12-18T00:55:10Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),tate,tate,https://www.tate.org.uk/,2026-12-18T00:55:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),mit,mit,https://www.mit.edu/,2026-12-18T00:55:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T00:55:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T00:55:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+Omkar Cloud,competitor,authenticated (free-plan key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T00:55:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),zeitzmocaa,zeitzmocaa,https://zeitzmocaa.museum/,2026-12-18T00:57:46Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),amul_india,amul_india,https://amul.com/,2026-12-18T00:57:48Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),university_of_cape_town,university_of_cape_town,https://www.uct.ac.za/,2026-12-18T00:57:49Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),unam_mx,unam_mx,https://www.unam.mx/,2026-12-18T00:57:50Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),ntu_sg,ntu_sg,https://www.ntu.edu.sg/,2026-12-18T00:57:51Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),utokyo_pr,utokyo_pr,https://www.u-tokyo.ac.jp/en/,2026-12-18T00:57:52Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),tu.muenchen,tu.muenchen,https://www.tum.de/en/,2026-12-18T00:57:54Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),lemonde_en,lemonde_en,https://www.lemonde.fr/,2026-12-18T00:57:57Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),sbbcffffs,sbbcffffs,https://www.sbb.ch/en,2026-12-18T00:57:58Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),museelouvre,museelouvre,https://www.louvre.fr/,2026-12-18T00:57:59Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),museofridakahlo,museofridakahlo,https://www.museofridakahlo.org.mx/,2026-12-18T00:58:01Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),who,who,https://www.who.int/,2026-12-18T00:58:02Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),europeanspaceagency,europeanspaceagency,https://www.esa.int/,2026-12-18T00:58:04Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),ethzurich,ethzurich,https://ethz.ch/en.html,2026-12-18T00:58:05Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),uppsalauniversity,uppsalauniversity,https://www.uu.se/en,2026-12-18T00:58:07Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),universityofbc,universityofbc,https://www.ubc.ca/,2026-12-18T00:58:08Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),sydneyoperahouse,sydneyoperahouse,https://www.sydneyoperahouse.com/,2026-12-18T00:58:09Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),rijksmuseum,rijksmuseum,https://www.rijksmuseum.nl/en,2026-12-18T00:58:11Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),cern,cern,https://home.cern/,2026-12-18T00:58:12Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),tate,tate,https://www.tate.org.uk/,2026-12-18T00:58:13Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),mit,mit,https://www.mit.edu/,2026-12-18T00:58:16Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),kuleuven,kuleuven,https://www.kuleuven.be/english/,2026-12-18T00:58:17Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),uniheidelberg,uniheidelberg,https://www.uni-heidelberg.de/en,2026-12-18T00:58:18Z,200,ok,1,1,returned username matches the handle on the org's own site
+SocialTap,competitor,authenticated (free signup credits key),univienna,univienna,https://www.univie.ac.at/en/,2026-12-18T00:58:20Z,200,ok,1,1,returned username matches the handle on the org's own site
