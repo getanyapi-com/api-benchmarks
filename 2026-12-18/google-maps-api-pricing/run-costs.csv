@@ -1,0 +1,14 @@
+service,calls,cost_usd,basis,uncharged_calls
+Serper,14,0.042,usage,0
+ReefAPI,14,0.014,usage,0
+API Serpent,14,0.00098,estimate,0
+scraper.tech,14,0.00154,estimate,0
+Crawl4AI,14,0.00896,estimate,0
+context.dev,14,0.0063,usage,0
+AnyAPI,14,0.01036,receipt,0
+upAPI,14,0,free,0
+LurkAPI,14,0.00826,usage,0
+ScrapeBadger,14,0.015055,usage,0
+LiteScrape,14,0.0021,usage,0
+Omkar Cloud,14,0,free,0
+SocialTap,14,0,free,0

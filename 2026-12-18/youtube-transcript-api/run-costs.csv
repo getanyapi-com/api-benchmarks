@@ -1,0 +1,15 @@
+service,calls,cost_usd,basis,uncharged_calls
+FreeTranscriptAPI,11,0,free,0
+API Tool Calls,11,0,free,0
+ScrapeCreators,11,0.010934,usage,0
+ReefAPI,11,0.0035,usage,4
+SocialCrawl,11,0.06885,estimate,2
+Scrappa,11,0.003056,usage,0
+ScrapeBadger,11,0.004732,usage,0
+scraper.tech,11,0.00044,estimate,0
+AnyAPI,11,0.0044,receipt,0
+LurkAPI,11,0.00649,usage,0
+Supadata,11,0,free,0
+TranscriptAPI.com,11,0,free,0
+Omkar Cloud,11,0,free,0
+SocialTap,11,0,free,0

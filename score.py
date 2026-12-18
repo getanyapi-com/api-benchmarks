@@ -5,14 +5,17 @@ Usage: python3 score.py [data folder]   (default: the 2026-12-18 folder next to 
 
 For each benchmark it checks that every service called every input once, that outputs.json
 holds exactly one entry for each (service, input_id) in observations.csv, and that the hits
-and total recorded in each observation follow from the values in its output entry. It prints
-each service's calls, failed calls, hits over total and measured fraction, then exits 1 if
-any check failed. Python 3.8 or later, standard library only, no network.
+and total recorded in each observation follow from the values in its output entry. It also
+checks that run-costs.csv lists each service with its call count. It prints each service's
+calls, failed calls, hits over total, measured fraction, run cost and cost basis, the estimated
+cost of each study and of the whole run, then exits 1 if any check failed. Python 3.8 or later, standard library only, no network.
 """
 import csv
 import json
 import re
 import sys
+from collections import Counter
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 SLUGS = (
@@ -30,6 +33,8 @@ METRIC = {
     "instagram-api": "handles returning the right profile",
     "youtube-transcript-api": "videos with a transcript in the spoken language",
 }
+COST_FIELDS = ["service", "calls", "cost_usd", "basis", "uncharged_calls"]
+COST_BASES = {"receipt", "usage", "estimate", "free"}
 SPOKEN_PHRASES = 2  # two known phrases per video, both must appear
 
 
@@ -52,6 +57,38 @@ def stated_test_items(row):
 def read_observations(folder):
     with open(folder / "observations.csv", newline="", encoding="utf-8") as f:
         return [r for r in csv.DictReader(f) if r["role"] in SHOWN_ROLES]
+
+
+def read_costs(folder, rows):
+    """run-costs.csv has one row per service in observations.csv, with the same number of calls."""
+    path = folder / "run-costs.csv"
+    if not path.exists():
+        return {}, [f"{path} is missing"]
+    problems, costs = [], {}
+    with open(path, newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        if reader.fieldnames != COST_FIELDS:
+            return {}, [f"run-costs.csv columns are not {','.join(COST_FIELDS)}"]
+        for r in reader:
+            where = f"run-costs.csv {r['service']}"
+            try:
+                calls, cost, uncharged = int(r["calls"]), Decimal(r["cost_usd"]), int(r["uncharged_calls"])
+            except (InvalidOperation, ValueError, TypeError):
+                problems.append(f"{where}: calls, cost_usd or uncharged_calls is not a number")
+                continue
+            if r["service"] in costs:
+                problems.append(f"{where}: listed twice")
+            if not cost.is_finite() or cost < 0 or r["basis"] not in COST_BASES or not 0 <= uncharged <= calls:
+                problems.append(f"{where}: negative cost, unknown basis or uncharged_calls outside 0..calls")
+            costs[r["service"]] = (calls, cost, r["basis"])
+    called = Counter(r["service"] for r in rows)
+    problems += [f"run-costs.csv has no row for {s}" for s in called if s not in costs]
+    problems += [f"run-costs.csv {s} is not in observations.csv" for s in costs if s not in called]
+    problems += [
+        f"run-costs.csv {s}: {costs[s][0]} calls, observations.csv has {n}"
+        for s, n in called.items() if s in costs and costs[s][0] != n
+    ]
+    return costs, problems
 
 
 def read_outputs(folder):
@@ -237,35 +274,41 @@ def score(slug, rows):
     return results
 
 
-def report(slug, results):
+def report(slug, results, costs):
     print(f"\n{slug}  ({METRIC[slug]})")
-    print(f"  {'service':<50} {'role':<11} {'calls':>5} {'failed':>6} {'hits/total':>11} {'fraction':>8}")
+    print(f"  {'service':<50} {'role':<11} {'calls':>5} {'failed':>6} {'hits/total':>11} {'fraction':>8} {'cost_usd':>10} basis")
     for service, role, calls, errors, hits, total, items in results:
         if items is not None:
             result, fraction = f"{items} test items", ""
         else:
             result = f"{hits}/{total}"
             fraction = f"{hits / total:.3f}" if total else "n/a"
-        print(f"  {service:<50} {role:<11} {calls:>5} {errors:>6} {result:>11} {fraction:>8}")
+        cost, basis = costs[service][1:] if service in costs else ("", "")
+        print(f"  {service:<50} {role:<11} {calls:>5} {errors:>6} {result:>11} {fraction:>8} {cost!s:>10} {basis}")
+    total = sum((c for _, c, _ in costs.values()), Decimal(0))
+    print(f"  estimated study cost, all bases and the reference included: ${total}")
+    return total
 
 
 def main():
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent / "2026-12-18"
-    failed = []
+    failed, run_cost = [], Decimal(0)
     for slug in SLUGS:
         folder = root / slug
         rows = read_observations(folder)
         outputs, problems = read_outputs(folder)
+        costs, cost_problems = read_costs(folder, rows)
+        problems += cost_problems
         if outputs is not None:
             problems += check_coverage(rows, outputs) + verify(slug, rows, outputs)
         failed += [f"{slug}: {p}" for p in problems]
-        report(slug, score(slug, rows))
-    print()
+        run_cost += report(slug, score(slug, rows), costs)
+    print(f"\nEstimated cost of the whole run, all bases and the reference included: ${run_cost}")
     for problem in failed:
         print(f"CHECK FAILED {problem}")
     if failed:
         return 1
-    print("All checks passed. Every service called every input once, and every recorded hits and total matches outputs.json.")
+    print("All checks passed. Every service called every input once, and every recorded hits and total matches outputs.json, and run-costs.csv matches each service's calls.")
     return 0
 
 

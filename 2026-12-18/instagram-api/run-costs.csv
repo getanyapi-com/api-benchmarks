@@ -1,0 +1,15 @@
+service,calls,cost_usd,basis,uncharged_calls
+SocialTap,29,0,free,0
+HikerAPI,29,0.0174,estimate,0
+ScrapeCreators,29,0.028826,usage,0
+context.dev,29,0.01305,usage,0
+Scrappa,29,0.008056,usage,0
+Virev,29,0.0145,receipt,0
+HeraScrape,29,0.0116,receipt,0
+APIAll (RapidAPI),29,0.010281,estimate,0
+Instagram Public Data (RapidAPI),29,0,free,0
+TikHub,29,0.052,estimate,3
+EnrichedNow,29,0.004375,estimate,4
+AnyAPI,29,0.00986,receipt,0
+LurkAPI,29,0.01711,usage,0
+Omkar Cloud,29,0,free,0

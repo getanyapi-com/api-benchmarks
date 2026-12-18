@@ -1,0 +1,11 @@
+service,calls,cost_usd,basis,uncharged_calls
+ScrapeBadger,5,0.002151,estimate,0
+CompSniper,5,0.0225,estimate,0
+CompsAPI,5,0.0058,estimate,0
+AnyAPI,5,0.015,receipt,0
+eBay Sold Listings API (ebaysoldlistingsapi.com),5,0,free,0
+Soldgraph,5,0,free,0
+SoldFetch,5,0,free,0
+SoldComps (sold-comps.com),5,0,free,0
+soldcomps.io,5,0,free,0
+OpenWeb Ninja,5,0,free,0
