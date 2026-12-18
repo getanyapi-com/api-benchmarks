@@ -46,11 +46,15 @@ The first four studies include every input a service received in its denominator
 
 ## Prices
 
-The comparison pages on getanyapi.com show these published prices per 1,000 units. The run costs below are published only in this dataset.
+Compare the published prices in USD per 1,000 requests across each study. A published price is what a vendor's paid plan or pack charges. It is separate from the run costs below, which are what our own test calls cost on the accounts we already had. Run costs are published only in this dataset.
 
-The price directories reflect public pricing and documentation checked on December 16 and 18, 2026. See each row for the check date. When a rate per 1,000 is available, check the assumptions in that row. Some rates require a larger purchase or full use of a plan. The units are transcripts for YouTube, profiles for Instagram, places or reviews for Maps and calls for eBay. Currencies are shown as published. In the two Maps directories, `other_unit_usd_per_1000` and `other_unit` give the vendor’s rate when we cannot establish a price per place or review. The reviews directory keeps the entry rate alongside `usd_per_1000_reviews_full_use` where we calculated a lower rate on a larger plan.
+The price directories reflect public pricing and documentation checked on December 16 and 18, 2026. See each row for the check date. When a rate per 1,000 is available, check the assumptions in that row. Some rates require a larger purchase or full use of a plan. Currencies are shown as published. For YouTube, Instagram and eBay one request returns one transcript, one profile or one sold search, so the directory's rate per 1,000 is a rate per 1,000 requests.
 
-AnyAPI's rows link to its catalog. The site reads the price from the catalog when loading the comparison. The Maps price calculations assume 20 places per search or 100 reviews per call. Actual results per request varied in the study.
+In the two Maps directories, `usd_per_1000_requests` is the vendor's rate per 1,000 requests, the basis for price sorting and scoring. `request_basis` says how the rate per request was worked out, and `request_plan` names the plan or pack it comes from. A vendor that bills in credits is converted at its credits per request. For example, Serper charges 3 credits per Maps search, and at $0.30 per 1,000 credits that is $0.90 per 1,000 requests. AnyAPI returned 10 reviews per request in this study, so its metered review price uses 10. Other services have different page sizes. See each row for the request and plan assumptions. For SoldComps.io on eBay, the five searches returned 87 sales. The rate uses the average of 17.4 sales per request.
+
+The older Maps columns are kept as historical bulk figures and are no longer used for the comparison: `usd_per_1000_places_entry`, `usd_per_1000_reviews_entry`, `usd_per_1000_reviews_full_use`, `other_unit_usd_per_1000` and `other_unit`. They state a price per 1,000 places or reviews, using the original page sizes in each row, or a rate in the vendor's own unit where we could not establish one per place or review.
+
+AnyAPI's rows link to its catalog. The site reads AnyAPI's price per request from the catalog when the comparison loads.
 
 ## Run costs
 
