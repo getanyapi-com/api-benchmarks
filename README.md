@@ -48,7 +48,20 @@ The first four studies include every input a service received in its denominator
 
 Compare the published prices in USD per 1,000 requests across each study. A published price is what a vendor's paid plan or pack charges. It is separate from the run costs below, which are what our own test calls cost on the accounts we already had. Run costs are published only in this dataset.
 
-The price directories reflect public pricing and documentation checked on December 16 and 18, 2026. See each row for the check date. When a rate per 1,000 is available, check the assumptions in that row. Some rates require a larger purchase or full use of a plan. Currencies are shown as published. For YouTube, Instagram and eBay one request returns one transcript, one profile or one sold search, so the directory's rate per 1,000 is a rate per 1,000 requests.
+The price directories reflect public pricing and documentation checked on December 16 and 18, 2026, except for eight Instagram rows checked again on December 22. See each row for the check date. When a rate per 1,000 is available, check the assumptions in that row. Some rates require a larger purchase or full use of a plan. Currencies are shown as published. For YouTube, Instagram and eBay one request returns one transcript, one profile or one sold search, so the directory's rate per 1,000 is a rate per 1,000 requests.
+
+On December 31, 2026, we corrected the prices of eight services in the Instagram directory. The first version used the rate of a smaller plan or pack, which made these services look more expensive than the lowest rate they publish. The new rates are the ones AnyAPI's website has shown since December 22. The benchmark calls, results and run costs did not change. The earlier prices are at commit [1aba9fa2a93310d00c1a7a12993210f1567ca86e](https://github.com/getanyapi-com/api-benchmarks/tree/1aba9fa2a93310d00c1a7a12993210f1567ca86e).
+
+| Service | Earlier USD per 1,000 | Corrected USD per 1,000 |
+| --- | ---: | ---: |
+| ScrapeCreators | 1.88 | 0.99 |
+| Scrappa | 0.30 | 0.20 |
+| LurkAPI | 0.93 | 0.59 |
+| OmkarCloud | 0.80 | 0.37 |
+| SocialTap | 1.45 | 0.75 |
+| APIAll (RapidAPI) | 0.495 | 0.3545 |
+| Instagram Public Data (RapidAPI) | 0.60 | 0.198 |
+| EnrichedNow | 0.145 | 0.0832 |
 
 In the two Maps directories, `usd_per_1000_requests` is the vendor's rate per 1,000 requests, the basis for price sorting and scoring. `request_basis` says how the rate per request was worked out, and `request_plan` names the plan or pack it comes from. A vendor that bills in credits is converted at its credits per request. For example, Serper charges 3 credits per Maps search, and at $0.30 per 1,000 credits that is $0.90 per 1,000 requests. AnyAPI returned 10 reviews per request in this study, so its metered review price uses 10. Other services have different page sizes. See each row for the request and plan assumptions. For SoldComps.io on eBay, the five searches returned 87 sales. The rate uses the average of 17.4 sales per request.
 
